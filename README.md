@@ -13,4 +13,4 @@ The architecture ensures fault tolerance, scalability, and security for running 
 
 ## Architecture Diagram  
 
-![AWS Architecture](./images/vpc-infrastructure.png)  
+![AWS Architecture](./vpc-infrastructure.png)  
